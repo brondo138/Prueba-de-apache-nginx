@@ -1,0 +1,52 @@
+/* Fondo suave */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to bottom, #f5f5f5, #dcdcdc);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenedor centrado */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+/* Tarjeta */
+.card {
+    background: #fff;
+    padding: 30px 50px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+/* Título */
+.card h1 {
+    font-size: 1.8rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Texto */
+.card p {
+    font-size: 1rem;
+    color: #444;
+    margin: 8px 0;
+}
+
+/* Estilo azul para nombre y código */
+.highlight {
+    color: #1a73e8;
+    font-weight: bold;
+    text-decoration: none;
+}
+.highlight:hover {
+    text-decoration: underline;
+}
